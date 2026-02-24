@@ -64,7 +64,7 @@ conn = mysql.connector.connect(
     host="localhost",
     user="root",
     password="actowiz",
-    database="Flight_Detail"
+    database="Extract_Json_Databse"
 )
 
 cursor = conn.cursor()
